@@ -1,0 +1,158 @@
+{
+  "titlos": "Διαδραστικά Ηλεκτρολογίας ΕΠΑΛ",
+  "etos": "2026-27",
+  "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/",
+  "mathimata": [
+    {
+      "id": "Β.1",
+      "titlos": "Ηλεκτροτεχνία (Κυκλώματα Συνεχούς και Εναλλασσόμενου Ρεύματος)",
+      "taxi": "Β΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-ilektrotechnia/",
+      "efarmoges": []
+    },
+    {
+      "id": "Β.2",
+      "titlos": "Εσωτερικές Ηλεκτρικές Εγκαταστάσεις και Ηλεκτρολογικό Σχέδιο",
+      "taxi": "Β΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-esoterikes-egkatastaseis/",
+      "efarmoges": []
+    },
+    {
+      "id": "Β.3",
+      "titlos": "Εισαγωγή στα Υπολογιστικά Συστήματα και στα Δίκτυα Επικοινωνιών",
+      "taxi": "Β΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-ypologistika-diktya/",
+      "efarmoges": []
+    },
+    {
+      "id": "Β.4",
+      "titlos": "Αυτοματισμοί, Αισθητήρες",
+      "taxi": "Β΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-aftomatismoi-aisthitires/",
+      "efarmoges": []
+    },
+    {
+      "id": "Β.5",
+      "titlos": "Αναλογικά και Ψηφιακά Ηλεκτρονικά",
+      "taxi": "Β΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-ilektronika/",
+      "efarmoges": []
+    },
+    {
+      "id": "Γ.1",
+      "titlos": "Ηλεκτροτεχνία 2",
+      "taxi": "Γ΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/",
+      "efarmoges": [
+        {
+          "titlos": "Αυτοαξιολόγηση Ενότητας 1: Εναλλασσόμενο ρεύμα",
+          "eidos": "Αυτοαξιολόγηση",
+          "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/e1-aftoaxiologisi/index.html",
+          "enotita": "Εναλλασσόμενο ρεύμα",
+          "ores": null,
+          "perigrafi": "10 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος."
+        },
+        {
+          "titlos": "Κύκλωμα RL σειράς",
+          "eidos": "Διαδραστικό",
+          "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/h14-rl-seiras/01-rl-seiras.html",
+          "enotita": "Κυκλώματα στο εναλλασσόμενο ρεύμα",
+          "ores": "14",
+          "perigrafi": "Αλλάζεις R, L, f και U και βλέπεις το διανυσματικό διάγραμμα, τις κυματομορφές και τους υπολογισμούς."
+        },
+        {
+          "titlos": "Αυτοαξιολόγηση Ενότητας 2: Κυκλώματα στο εναλλασσόμενο ρεύμα",
+          "eidos": "Αυτοαξιολόγηση",
+          "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/e2-aftoaxiologisi/index.html",
+          "enotita": "Κυκλώματα στο εναλλασσόμενο ρεύμα",
+          "ores": null,
+          "perigrafi": "15 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος."
+        },
+        {
+          "titlos": "Αυτοαξιολόγηση Ενότητας 3: Ισχύς και αντιστάθμιση στο Ε.Ρ.",
+          "eidos": "Αυτοαξιολόγηση",
+          "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/e3-aftoaxiologisi/index.html",
+          "enotita": "Ισχύς και αντιστάθμιση στο Ε.Ρ.",
+          "ores": null,
+          "perigrafi": "12 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος."
+        },
+        {
+          "titlos": "Walter Fendt: Γεννήτρια",
+          "eidos": "Εξωτερικός σύνδεσμος",
+          "url": "https://www.walter-fendt.de/html5/phel/generator_el.htm",
+          "enotita": null,
+          "ores": "4,47",
+          "perigrafi": "Περιστρεφόμενο πλαίσιο και κυματομορφή τάσης."
+        },
+        {
+          "titlos": "Walter Fendt: Απλά κυκλώματα Ε.Ρ.",
+          "eidos": "Εξωτερικός σύνδεσμος",
+          "url": "https://www.walter-fendt.de/html5/phel/accircuits_el.htm",
+          "enotita": null,
+          "ores": "10-13",
+          "perigrafi": "Τάση, ρεύμα και φάση σε R, L, C."
+        },
+        {
+          "titlos": "PhET: Εργαστήριο κατασκευής κυκλωμάτων Ε.Ρ.",
+          "eidos": "Εξωτερικός σύνδεσμος",
+          "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_all.html?locale=el",
+          "enotita": null,
+          "ores": "6,13,14,18,20,24,25,27,38,39,43,44",
+          "perigrafi": "Κατασκευή κυκλώματος και μετρήσεις."
+        },
+        {
+          "titlos": "Falstad: CircuitJS",
+          "eidos": "Εξωτερικός σύνδεσμος",
+          "url": "https://www.falstad.com/circuit/circuitjs.html",
+          "enotita": null,
+          "ores": "22,28,48,54,62,64,65,66",
+          "perigrafi": "Προσομοίωση κυκλώματος με παλμογράφο."
+        },
+        {
+          "titlos": "Falstad: Γέφυρα πλήρους ανόρθωσης",
+          "eidos": "Εξωτερικός σύνδεσμος",
+          "url": "https://www.falstad.com/circuit/e-fullrect.html",
+          "enotita": null,
+          "ores": "63",
+          "perigrafi": "Ποιες δίοδοι άγουν σε κάθε ημιπερίοδο."
+        },
+        {
+          "titlos": "Ψηφιακό Φροντιστήριο",
+          "eidos": "Εξωτερικός σύνδεσμος",
+          "url": "https://streaming.digitalschool.gov.gr/levels/ilektrotechnia-2-g-epangelmatikou-lykeiou-epangelmatiko-lykeio/",
+          "enotita": null,
+          "ores": "1-66",
+          "perigrafi": "Μαγνητοσκοπημένα μαθήματα του Υπουργείου."
+        }
+      ]
+    },
+    {
+      "id": "Γ.2",
+      "titlos": "Ηλεκτρικές Μηχανές",
+      "taxi": "Γ΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrikes-michanes/",
+      "efarmoges": []
+    },
+    {
+      "id": "Γ.3",
+      "titlos": "Ηλεκτρολογικές Εγκαταστάσεις 2",
+      "taxi": "Γ΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrologikes-egkatastaseis-2/",
+      "efarmoges": []
+    },
+    {
+      "id": "Γ.4",
+      "titlos": "Εργαστήριο Ηλεκτροτεχνίας – Ηλεκτρικών Μηχανών",
+      "taxi": "Γ΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ergastirio-ilektrotechnias-michanon/",
+      "efarmoges": []
+    },
+    {
+      "id": "Γ.5",
+      "titlos": "Αυτοματισμοί Προγραμματιζόμενης Λογικής",
+      "taxi": "Γ΄ ΕΠΑΛ",
+      "url": "https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-aftomatismoi-programmatizomenis-logikis/",
+      "efarmoges": []
+    }
+  ]
+}

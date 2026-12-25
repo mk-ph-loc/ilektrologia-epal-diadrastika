@@ -1,0 +1,53 @@
+# Διαδραστικά Ηλεκτρολογίας ΕΠΑΛ
+
+> Κατάλογος προσομοιώσεων και ασκήσεων ανά μάθημα. Ίδια στοιχεία σε JSON: https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/katalogos.json
+
+## Β.1 Ηλεκτροτεχνία (Κυκλώματα Συνεχούς και Εναλλασσόμενου Ρεύματος) (Β΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-ilektrotechnia/)
+
+## Β.2 Εσωτερικές Ηλεκτρικές Εγκαταστάσεις και Ηλεκτρολογικό Σχέδιο (Β΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-esoterikes-egkatastaseis/)
+
+## Β.3 Εισαγωγή στα Υπολογιστικά Συστήματα και στα Δίκτυα Επικοινωνιών (Β΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-ypologistika-diktya/)
+
+## Β.4 Αυτοματισμοί, Αισθητήρες (Β΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-aftomatismoi-aisthitires/)
+
+## Β.5 Αναλογικά και Ψηφιακά Ηλεκτρονικά (Β΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/b-epal-ilektronika/)
+
+## Γ.1 Ηλεκτροτεχνία 2 (Γ΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/)
+- [Αυτοαξιολόγηση Ενότητας 1: Εναλλασσόμενο ρεύμα](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/e1-aftoaxiologisi/index.html): Αυτοαξιολόγηση. 10 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+- [Κύκλωμα RL σειράς](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/h14-rl-seiras/01-rl-seiras.html): Διαδραστικό. Αλλάζεις R, L, f και U και βλέπεις το διανυσματικό διάγραμμα, τις κυματομορφές και τους υπολογισμούς.
+- [Αυτοαξιολόγηση Ενότητας 2: Κυκλώματα στο εναλλασσόμενο ρεύμα](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/e2-aftoaxiologisi/index.html): Αυτοαξιολόγηση. 15 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+- [Αυτοαξιολόγηση Ενότητας 3: Ισχύς και αντιστάθμιση στο Ε.Ρ.](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrotechnia-2/e3-aftoaxiologisi/index.html): Αυτοαξιολόγηση. 12 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+- [Walter Fendt: Γεννήτρια](https://www.walter-fendt.de/html5/phel/generator_el.htm): Εξωτερικός σύνδεσμος. Περιστρεφόμενο πλαίσιο και κυματομορφή τάσης.
+- [Walter Fendt: Απλά κυκλώματα Ε.Ρ.](https://www.walter-fendt.de/html5/phel/accircuits_el.htm): Εξωτερικός σύνδεσμος. Τάση, ρεύμα και φάση σε R, L, C.
+- [PhET: Εργαστήριο κατασκευής κυκλωμάτων Ε.Ρ.](https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_all.html?locale=el): Εξωτερικός σύνδεσμος. Κατασκευή κυκλώματος και μετρήσεις.
+- [Falstad: CircuitJS](https://www.falstad.com/circuit/circuitjs.html): Εξωτερικός σύνδεσμος. Προσομοίωση κυκλώματος με παλμογράφο.
+- [Falstad: Γέφυρα πλήρους ανόρθωσης](https://www.falstad.com/circuit/e-fullrect.html): Εξωτερικός σύνδεσμος. Ποιες δίοδοι άγουν σε κάθε ημιπερίοδο.
+- [Ψηφιακό Φροντιστήριο](https://streaming.digitalschool.gov.gr/levels/ilektrotechnia-2-g-epangelmatikou-lykeiou-epangelmatiko-lykeio/): Εξωτερικός σύνδεσμος. Μαγνητοσκοπημένα μαθήματα του Υπουργείου.
+
+## Γ.2 Ηλεκτρικές Μηχανές (Γ΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrikes-michanes/)
+
+## Γ.3 Ηλεκτρολογικές Εγκαταστάσεις 2 (Γ΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ilektrologikes-egkatastaseis-2/)
+
+## Γ.4 Εργαστήριο Ηλεκτροτεχνίας – Ηλεκτρικών Μηχανών (Γ΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-ergastirio-ilektrotechnias-michanon/)
+
+## Γ.5 Αυτοματισμοί Προγραμματιζόμενης Λογικής (Γ΄ ΕΠΑΛ)
+
+- [Σελίδα μαθήματος](https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/mathimata/g-epal-aftomatismoi-programmatizomenis-logikis/)

@@ -1,0 +1,25 @@
+/* Σελίδες καταλόγου. Χωρίς εξωτερικές γραμματοσειρές, ώστε να ανοίγουν και offline. */
+:root{--keimeno:#1d2733;--ypotono:#566575;--titlos:#1f4e79;--syndesmos:#1a5a96;--grammi:#d5dde5;--fonto:#fff;--pedio:#fff}
+@media (prefers-color-scheme:dark){:root{--keimeno:#e3e9ef;--ypotono:#a2b0be;--titlos:#a9cdef;--syndesmos:#8ec1f2;--grammi:#35424f;--fonto:#151c23;--pedio:#1e2730}}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:2rem 1.25rem 4rem;max-width:52rem;font:1.0625rem/1.55 system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--keimeno);background:var(--fonto)}
+h1{font-size:1.9rem;line-height:1.2;color:var(--titlos);margin:0 0 .4rem;text-wrap:balance}
+h2{font-size:1.3rem;color:var(--titlos);margin:2.5rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .2rem}
+header p{margin:0;color:var(--ypotono)}
+header .piso{margin-bottom:1rem}
+a{color:var(--syndesmos);text-underline-offset:.2em}
+a:focus-visible,input:focus-visible{outline:3px solid var(--syndesmos);outline-offset:2px}
+ul{list-style:none;margin:0;padding:0}
+.mathimata li,.efarmogi{border-bottom:1px solid var(--grammi);padding:.7rem 0}
+.mathimata li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem}
+.mathimata span,.stoixeia,.simeiosi{color:var(--ypotono);font-size:.92rem}
+.adeio a{color:var(--ypotono)}
+.efarmogi>a{font-weight:600}
+.efarmogi p{margin:.1rem 0 0}
+.simeiosi{margin:0}
+.keno{margin-top:2rem}
+.anazitisi{margin:1.5rem 0 .5rem}
+.anazitisi label{display:block;font-weight:600;margin-bottom:.3rem}
+.anazitisi input{width:100%;font:inherit;padding:.55rem .7rem;color:inherit;background:var(--pedio);border:1px solid var(--ypotono);border-radius:6px}
+[hidden]{display:none!important}

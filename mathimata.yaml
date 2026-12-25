@@ -1,0 +1,45 @@
+# Μητρώο μαθημάτων του δημόσιου καταλόγου. Η μόνη πηγή για κωδικούς, τίτλους και φακέλους.
+# Κάθε μάθημα έχει φάκελο mathimata/<slug>/. Χωρίς ιδιωτικούς συνδέσμους (Drive, private αποθετήρια).
+etos: 2026-27
+dieftynsi: https://mk-ph-loc.github.io/ilektrologia-epal-diadrastika/
+mathimata:
+- id: Β.1
+  slug: b-epal-ilektrotechnia
+  titlos: Ηλεκτροτεχνία (Κυκλώματα Συνεχούς και Εναλλασσόμενου Ρεύματος)
+  taxi: Β΄
+- id: Β.2
+  slug: b-epal-esoterikes-egkatastaseis
+  titlos: Εσωτερικές Ηλεκτρικές Εγκαταστάσεις και Ηλεκτρολογικό Σχέδιο
+  taxi: Β΄
+- id: Β.3
+  slug: b-epal-ypologistika-diktya
+  titlos: Εισαγωγή στα Υπολογιστικά Συστήματα και στα Δίκτυα Επικοινωνιών
+  taxi: Β΄
+- id: Β.4
+  slug: b-epal-aftomatismoi-aisthitires
+  titlos: Αυτοματισμοί, Αισθητήρες
+  taxi: Β΄
+- id: Β.5
+  slug: b-epal-ilektronika
+  titlos: Αναλογικά και Ψηφιακά Ηλεκτρονικά
+  taxi: Β΄
+- id: Γ.1
+  slug: g-epal-ilektrotechnia-2
+  titlos: Ηλεκτροτεχνία 2
+  taxi: Γ΄
+- id: Γ.2
+  slug: g-epal-ilektrikes-michanes
+  titlos: Ηλεκτρικές Μηχανές
+  taxi: Γ΄
+- id: Γ.3
+  slug: g-epal-ilektrologikes-egkatastaseis-2
+  titlos: Ηλεκτρολογικές Εγκαταστάσεις 2
+  taxi: Γ΄
+- id: Γ.4
+  slug: g-epal-ergastirio-ilektrotechnias-michanon
+  titlos: Εργαστήριο Ηλεκτροτεχνίας – Ηλεκτρικών Μηχανών
+  taxi: Γ΄
+- id: Γ.5
+  slug: g-epal-aftomatismoi-programmatizomenis-logikis
+  titlos: Αυτοματισμοί Προγραμματιζόμενης Λογικής
+  taxi: Γ΄

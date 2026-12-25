@@ -1,0 +1,61 @@
+# Εφαρμογές του μαθήματος. Το γράφει το scripts/eisagogi.py· τίτλος, περιγραφή, ενότητα και ώρες
+# διορθώνονται εδώ με το χέρι και διατηρούνται. Μετά: python3 scripts/selides.py
+enotites:
+  1: Εναλλασσόμενο ρεύμα
+  2: Κυκλώματα στο εναλλασσόμενο ρεύμα
+  3: Ισχύς και αντιστάθμιση στο Ε.Ρ.
+  4: Συντονισμός σειράς
+  5: Τριφασικό ρεύμα
+  6: Ανόρθωση του Ε.Ρ.
+  7: Τελική επανάληψη
+efarmoges:
+- id: e1-aftoaxiologisi
+  titlos: 'Αυτοαξιολόγηση Ενότητας 1: Εναλλασσόμενο ρεύμα'
+  eidos: aftoaxiologisi
+  perigrafi: 10 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+  selida: e1-aftoaxiologisi/index.html
+  enotita: 1
+- id: h14-rl-seiras
+  titlos: Κύκλωμα RL σειράς
+  eidos: diadrastiko
+  perigrafi: Αλλάζεις R, L, f και U και βλέπεις το διανυσματικό διάγραμμα, τις κυματομορφές και τους υπολογισμούς.
+  selida: h14-rl-seiras/01-rl-seiras.html
+  ores: '14'
+  enotita: 2
+- id: e2-aftoaxiologisi
+  titlos: 'Αυτοαξιολόγηση Ενότητας 2: Κυκλώματα στο εναλλασσόμενο ρεύμα'
+  eidos: aftoaxiologisi
+  perigrafi: 15 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+  selida: e2-aftoaxiologisi/index.html
+  enotita: 2
+- id: e3-aftoaxiologisi
+  titlos: 'Αυτοαξιολόγηση Ενότητας 3: Ισχύς και αντιστάθμιση στο Ε.Ρ.'
+  eidos: aftoaxiologisi
+  perigrafi: 12 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+  selida: e3-aftoaxiologisi/index.html
+  enotita: 3
+exoterikes:
+- titlos: 'Walter Fendt: Γεννήτρια'
+  url: https://www.walter-fendt.de/html5/phel/generator_el.htm
+  perigrafi: Περιστρεφόμενο πλαίσιο και κυματομορφή τάσης.
+  ores: 4,47
+- titlos: 'Walter Fendt: Απλά κυκλώματα Ε.Ρ.'
+  url: https://www.walter-fendt.de/html5/phel/accircuits_el.htm
+  perigrafi: Τάση, ρεύμα και φάση σε R, L, C.
+  ores: 10-13
+- titlos: 'PhET: Εργαστήριο κατασκευής κυκλωμάτων Ε.Ρ.'
+  url: https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_all.html?locale=el
+  perigrafi: Κατασκευή κυκλώματος και μετρήσεις.
+  ores: 6,13,14,18,20,24,25,27,38,39,43,44
+- titlos: 'Falstad: CircuitJS'
+  url: https://www.falstad.com/circuit/circuitjs.html
+  perigrafi: Προσομοίωση κυκλώματος με παλμογράφο.
+  ores: 22,28,48,54,62,64,65,66
+- titlos: 'Falstad: Γέφυρα πλήρους ανόρθωσης'
+  url: https://www.falstad.com/circuit/e-fullrect.html
+  perigrafi: Ποιες δίοδοι άγουν σε κάθε ημιπερίοδο.
+  ores: '63'
+- titlos: Ψηφιακό Φροντιστήριο
+  url: https://streaming.digitalschool.gov.gr/levels/ilektrotechnia-2-g-epangelmatikou-lykeiou-epangelmatiko-lykeio/
+  perigrafi: Μαγνητοσκοπημένα μαθήματα του Υπουργείου.
+  ores: 1-66
