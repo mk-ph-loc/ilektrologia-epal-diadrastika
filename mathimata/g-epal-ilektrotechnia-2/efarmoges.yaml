@@ -46,6 +46,12 @@ efarmoges:
   perigrafi: 15 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
   selida: e5-aftoaxiologisi/index.html
   enotita: 5
+- id: e6-aftoaxiologisi
+  titlos: 'Αυτοαξιολόγηση Ενότητας 6: Ανόρθωση του Ε.Ρ.'
+  eidos: aftoaxiologisi
+  perigrafi: 12 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
+  selida: e6-aftoaxiologisi/index.html
+  enotita: 6
 exoterikes:
 - titlos: 'Walter Fendt: Γεννήτρια'
   url: https://www.walter-fendt.de/html5/phel/generator_el.htm
