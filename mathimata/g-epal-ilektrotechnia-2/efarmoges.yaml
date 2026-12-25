@@ -52,6 +52,11 @@ efarmoges:
   perigrafi: 12 ερωτήσεις, διαφορετικές σε κάθε άνοιγμα. Οι σωστές απαντήσεις φαίνονται στο τέλος.
   selida: e6-aftoaxiologisi/index.html
   enotita: 6
+- id: ergastirio
+  titlos: Εργαστήριο Ηλεκτροτεχνίας
+  eidos: diadrastiko
+  perigrafi: '15 διαδραστικοί σταθμοί σε όλη την ύλη, με αρίθμηση κατά το βιβλίο: διανυσματικά διαγράμματα, κυματομορφές, υπολογισμοί.'
+  selida: ergastirio/00-ergastirio.html
 exoterikes:
 - titlos: 'Walter Fendt: Γεννήτρια'
   url: https://www.walter-fendt.de/html5/phel/generator_el.htm
