@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Εργαστήριο Ηλεκτροτεχνίας</title>
+  <!-- 1. Δήλωση αρχείων της σελίδας (διαδρομές σχετικές με το zip, χωρίς ../) -->
+  <script>window.bgAssets = { css: ["assets/css/bg-ebook.css", "assets/css/lab.css"], js: [] };</script>
+  <!-- 2. bg-loader v2: ΜΗΝ ΤΡΟΠΟΠΟΙΗΣΕΙΣ (επιβεβαιωμένος στο eclass.sch.gr 8/12/2026) -->
+  <script>
+    /* bg-loader v2: σωστή βάση διαδρομών σε eClass (show.php?…), LAN, site, file:// */
+    (function () {
+      var h = location.href.split("#")[0], base, book = null;
+      if (h.indexOf("show.php?") > -1) {
+        var m = h.match(/^(.*show\.php)\?([^\/?]+\/\d+\/)([^\/?]*)/);
+        if (m) { book = m[1] + "?" + m[2]; base = m[1] + "/" + m[2] + m[3] + "/"; }
+      }
+      if (!base) {
+        var p = h.match(/^(.*show\.php\/[^\/?]+\/\d+\/)/);
+        if (p) book = p[1].replace("show.php/", "show.php?");
+        base = h.replace(/\?.*$/, "").replace(/[^\/]*$/, "");
+      }
+      window.bgBase = base;
+      var need = window.bgAssets || { css: [], js: [] };
+      need.css.forEach(function (x) {
+        var l = document.createElement("link"); l.rel = "stylesheet"; l.href = base + x;
+        document.head.appendChild(l);
+      });
+      need.js.forEach(function (x) {
+        var s = document.createElement("script"); s.src = base + x; s.async = false;
+        document.head.appendChild(s);
+      });
+      function norm(t) { return (t || "").replace(/\s+/g, " ").trim().toLowerCase(); }
+      function wire() {
+        [].forEach.call(document.querySelectorAll("[data-bg-src]"), function (el) {
+          el.src = base + el.getAttribute("data-bg-src");
+        });
+        var sel = document.querySelector("select[name=section]");
+        [].forEach.call(document.querySelectorAll("[data-bg-href]"), function (el) {
+          var url = base + el.getAttribute("data-bg-href"), want = norm(el.getAttribute("data-bg-title"));
+          if (book && sel && want) {
+            [].forEach.call(sel.options, function (o) {
+              if (norm(o.text) === want && /^\d+,\d+$/.test(o.value)) url = book + o.value + "/";
+            });
+          }
+          el.href = url;
+        });
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wire); else wire();
+    })();
+  </script>
+</head>
+<body>
+<div class="bg-lab">
+  <h1>Εργαστήριο Ηλεκτροτεχνίας</h1>
+  <p>15 σταθμοί με τη σειρά του βιβλίου. Αλλάζω τιμές, βλέπω διάγραμμα και υπολογισμούς, και δοκιμάζω τον εαυτό μου.</p>
+  <h4>Ενότητα 1: Εναλλασσόμενο ρεύμα</h4>
+  <ul>
+    <li><a data-bg-href="01-paragogi.html" data-bg-title="5.1.2 Παραγωγή ημιτονικού ρεύματος" href="01-paragogi.html">5.1.2 Παραγωγή ημιτονικού ρεύματος</a> <span class="bg-note">ώρες 4</span></li>
+    <li><a data-bg-href="02-megethi.html" data-bg-title="5.1.3–5.1.5 Χαρακτηριστικά μεγέθη και ενεργός τιμή" href="02-megethi.html">5.1.3–5.1.5 Χαρακτηριστικά μεγέθη και ενεργός τιμή</a> <span class="bg-note">ώρες 5, 6</span></li>
+    <li><a data-bg-href="03-dianysmata.html" data-bg-title="5.1.6–5.1.8 Διανύσματα και διαφορά φάσης" href="03-dianysmata.html">5.1.6–5.1.8 Διανύσματα και διαφορά φάσης</a> <span class="bg-note">ώρες 7, 8, 9</span></li>
+  </ul>
+  <h4>Ενότητα 2: Κυκλώματα στο Ε.Ρ.</h4>
+  <ul>
+    <li><a data-bg-href="04-vasika.html" data-bg-title="5.2.1 Ωμική αντίσταση, πηνίο, πυκνωτής" href="04-vasika.html">5.2.1 Ωμική αντίσταση, πηνίο, πυκνωτής</a> <span class="bg-note">ώρες 10-13</span></li>
+    <li><a data-bg-href="05-seiras.html" data-bg-title="5.2.2.α–γ Κυκλώματα σειράς RL, RC, RLC" href="05-seiras.html">5.2.2.α–γ Κυκλώματα σειράς RL, RC, RLC</a> <span class="bg-note">ώρες 14-23</span></li>
+    <li><a data-bg-href="06-parallilo.html" data-bg-title="5.2.2.δ Κύκλωμα RLC παράλληλα" href="06-parallilo.html">5.2.2.δ Κύκλωμα RLC παράλληλα</a> <span class="bg-note">ώρες 24-29</span></li>
+  </ul>
+  <h4>Ενότητα 3: Ισχύς και αντιστάθμιση</h4>
+  <ul>
+    <li><a data-bg-href="07-ischys.html" data-bg-title="5.3.1–5.3.4 Ισχύς και τρίγωνο ισχύος" href="07-ischys.html">5.3.1–5.3.4 Ισχύς και τρίγωνο ισχύος</a> <span class="bg-note">ώρες 31-37</span></li>
+    <li><a data-bg-href="08-antistathmisi.html" data-bg-title="5.3.5 Αντιστάθμιση" href="08-antistathmisi.html">5.3.5 Αντιστάθμιση</a> <span class="bg-note">ώρες 38-42</span></li>
+  </ul>
+  <h4>Ενότητα 4: Συντονισμός σειράς</h4>
+  <ul>
+    <li><a data-bg-href="09-syntonismos.html" data-bg-title="5.4.1 Συντονισμός σειράς" href="09-syntonismos.html">5.4.1 Συντονισμός σειράς</a> <span class="bg-note">ώρες 43-46</span></li>
+  </ul>
+  <h4>Ενότητα 5: Τριφασικό ρεύμα</h4>
+  <ul>
+    <li><a data-bg-href="10-trifasiko.html" data-bg-title="5.5.1–5.5.3 Τριφασικό, φασική και πολική τάση" href="10-trifasiko.html">5.5.1–5.5.3 Τριφασικό, φασική και πολική τάση</a> <span class="bg-note">ώρες 47-50</span></li>
+    <li><a data-bg-href="11-asteras-trigono.html" data-bg-title="5.5.4 Αστέρας και τρίγωνο" href="11-asteras-trigono.html">5.5.4 Αστέρας και τρίγωνο</a> <span class="bg-note">ώρες 51-55</span></li>
+    <li><a data-bg-href="12-ischys-trifasikou.html" data-bg-title="5.5.5 Ισχύς τριφασικού, κινητήρας, αντιστάθμιση" href="12-ischys-trifasikou.html">5.5.5 Ισχύς τριφασικού, κινητήρας, αντιστάθμιση</a> <span class="bg-note">ώρες 56-60</span></li>
+  </ul>
+  <h4>Ενότητα 6: Ανόρθωση</h4>
+  <ul>
+    <li><a data-bg-href="13-anorthosi.html" data-bg-title="6.1.2 και 6.1.4 Μονοφασική ανόρθωση και φίλτρο" href="13-anorthosi.html">6.1.2 και 6.1.4 Μονοφασική ανόρθωση και φίλτρο</a> <span class="bg-note">ώρες 61-63, 65</span></li>
+    <li><a data-bg-href="14-trifasiki-anorthosi.html" data-bg-title="6.1.3 Τριφασική ανόρθωση" href="14-trifasiki-anorthosi.html">6.1.3 Τριφασική ανόρθωση</a> <span class="bg-note">ώρες 64</span></li>
+    <li><a data-bg-href="15-zener.html" data-bg-title="6.1.4 Σταθεροποίηση με δίοδο Zener" href="15-zener.html">6.1.4 Σταθεροποίηση με δίοδο Zener</a> <span class="bg-note">ώρες 66</span></li>
+  </ul>
+  <p class="bg-note">Ηλεκτροτεχνία 2 Γ΄ ΕΠΑΛ · Αρίθμηση κατά το Β1 · Υπολογισμοί με π = 3,14.</p>
+</div>
+</body>
+</html>

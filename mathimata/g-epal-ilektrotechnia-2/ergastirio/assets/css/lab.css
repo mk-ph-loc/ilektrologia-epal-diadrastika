@@ -1,0 +1,6 @@
+.bg-lab .lab-ctrl{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.35rem 0}
+.bg-lab .lab-ctrl label{width:11rem}
+.bg-lab .lab-ctrl input[type=range]{flex:1;min-width:160px}
+.bg-lab .lab-ctrl select{font-size:1rem;padding:.2rem .4rem}
+.bg-lab .lab-fig svg{width:100%;height:auto;max-width:420px}
+.bg-lab .lab-msg{font-size:1.05rem}
